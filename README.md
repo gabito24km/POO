@@ -1,1 +1,1 @@
-Hola, Esta es mi examen para POO porlo cual realizamos Junto a mi compañero Pablo barra un app que realiza gestion de plantillas para un servicio tecnico basico de consolas, pc y notebooks. 
+Este proyecto corresponde al examen final de la asignatura de Programación Orientada a Objetos (POO), desarrollado por Gabriel de la Cruz y Pablo Barra. Consiste en una aplicación de gestión de órdenes y plantillas para un servicio técnico básico de consolas, PC de escritorio y notebooks.
