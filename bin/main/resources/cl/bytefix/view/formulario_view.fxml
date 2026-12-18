@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.bytefix.controller.FormularioController" spacing="10" prefWidth="420">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <Label text="Datos del Equipo" styleClass="titulo"/>
+
+    <GridPane hgap="10" vgap="8">
+        <Label text="Código (ORD-0001):" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCodigo" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Tipo:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cbTipo" prefWidth="200" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Marca:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMarca" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Modelo:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtModelo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Año compra:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAnio" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Estado:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cbEstado" prefWidth="200" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="RUT Cliente:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtRut" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <Label text="Nombre Cliente:" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNombreCliente" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+
+        <Label text="Teléfono (9 dígitos):" GridPane.rowIndex="8" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtTelefono" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+
+        <!-- Campos Notebook -->
+        <Label text="Pulgadas (Notebook):" GridPane.rowIndex="9" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtPulgadas" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+
+        <Label text="Incluye cargador:" GridPane.rowIndex="10" GridPane.columnIndex="0"/>
+        <CheckBox fx:id="chkCargador" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+
+        <!-- Campos Desktop -->
+        <Label text="Watts fuente (Desktop):" GridPane.rowIndex="11" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtWatts" GridPane.rowIndex="11" GridPane.columnIndex="1"/>
+
+        <Label text="Gabinete (Desktop):" GridPane.rowIndex="12" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cbGabinete" prefWidth="200" GridPane.rowIndex="12" GridPane.columnIndex="1"/>
+
+        <!-- Campos Consola -->
+        <Label text="Almacenamiento GB:" GridPane.rowIndex="13" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtGb" GridPane.rowIndex="13" GridPane.columnIndex="1"/>
+
+        <Label text="Cantidad controles:" GridPane.rowIndex="14" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtControles" GridPane.rowIndex="14" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#cerrar"/>
+        <Button text="Guardar" onAction="#guardar" styleClass="btn-primario"/>
+    </HBox>
+</VBox>

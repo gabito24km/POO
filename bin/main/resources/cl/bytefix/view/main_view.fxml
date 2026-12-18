@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.bytefix.controller.MainController" prefWidth="900" prefHeight="550">
+
+    <top>
+        <VBox spacing="10" styleClass="header">
+            <padding><Insets top="15" right="20" bottom="15" left="20"/></padding>
+            <Label text="ByteFix - Gestión de Equipos" styleClass="titulo"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="txtBuscar" promptText="Buscar por código (ORD-...) o RUT cliente..." prefWidth="320"/>
+                <ComboBox fx:id="cbFiltroTipo" prefWidth="150"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Nuevo Equipo" onAction="#abrirFormularioNuevo" styleClass="btn-primario"/>
+                <Button text="Editar" onAction="#abrirFormularioEditar"/>
+                <Button text="Eliminar" onAction="#eliminarSeleccionado" styleClass="btn-peligro"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaEquipos">
+            <columns>
+                <TableColumn fx:id="colCodigo" text="Código" prefWidth="110"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="100"/>
+                <TableColumn fx:id="colMarcaModelo" text="Marca / Modelo" prefWidth="180"/>
+                <TableColumn fx:id="colCliente" text="Cliente (RUT)" prefWidth="170"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/>
+                <TableColumn fx:id="colCosto" text="Costo Estimado" prefWidth="130"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="20" alignment="CENTER_LEFT" styleClass="footer">
+            <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
+            <Label fx:id="lblTotalEquipos" text="Equipos registrados: 0"/>
+            <Label fx:id="lblTotalValor" text="Total estimado: $0"/>
+        </HBox>
+    </bottom>
+</BorderPane>
